@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="680" viewBox="0 0 1200 680">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0d1117"/><stop offset="1" stop-color="#0a0e14"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#111823"/><stop offset="1" stop-color="#0e141d"/>
+    </linearGradient>
+    <linearGradient id="head" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#132033"/><stop offset="1" stop-color="#0f1826"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="680" rx="14" fill="url(#bg)" stroke="#1f2b3d"/>
+  <rect x="0" y="0" width="1200" height="46" rx="14" fill="url(#head)"/>
+  <circle cx="26" cy="23" r="6" fill="#ff5f57"/>
+  <circle cx="48" cy="23" r="6" fill="#febc2e"/>
+  <circle cx="70" cy="23" r="6" fill="#28c840"/>
+  <text x="96" y="29" fill="#7d8fa8" font-family="Segoe UI, Arial" font-size="14">NetAI · 网络设备智能配置</text>
+
+  <rect x="14" y="58" width="250" height="608" rx="10" fill="url(#panel)" stroke="#1e2a3c"/>
+  <text x="34" y="88" fill="#93a7c0" font-family="Segoe UI, Arial" font-size="13" font-weight="600">拓扑</text>
+  <g stroke="#356a9d" stroke-width="1.6" fill="none" opacity="0.9">
+    <path d="M139 140 L79 186"/><path d="M139 140 L199 186"/>
+    <path d="M79 186 L139 232"/><path d="M199 186 L139 232"/>
+    <path d="M79 186 L39 232"/><path d="M199 186 L239 232"/>
+  </g>
+  <g fill="#16324f" stroke="#4f9dff" stroke-width="1.6">
+    <circle cx="139" cy="140" r="13"/><circle cx="79" cy="186" r="11"/>
+    <circle cx="199" cy="186" r="11"/><circle cx="139" cy="232" r="11"/>
+    <circle cx="39" cy="232" r="10"/><circle cx="239" cy="232" r="10"/>
+  </g>
+
+  <text x="34" y="292" fill="#93a7c0" font-family="Segoe UI, Arial" font-size="13" font-weight="600">设备</text>
+  <g font-family="Segoe UI, Arial" font-size="13">
+    <rect x="24" y="304" width="230" height="34" rx="7" fill="#16233a" stroke="#2c4a72"/>
+    <circle cx="42" cy="321" r="4" fill="#3ddc84"/>
+    <text x="58" y="326" fill="#c7d6ea">出口路由器 AR1</text>
+
+    <rect x="24" y="348" width="230" height="34" rx="7" fill="#111a28" stroke="#22314a"/>
+    <circle cx="42" cy="365" r="4" fill="#3ddc84"/>
+    <text x="58" y="370" fill="#a9bcd4">接入交换机 SW1</text>
+
+    <rect x="24" y="392" width="230" height="34" rx="7" fill="#111a28" stroke="#22314a"/>
+    <circle cx="42" cy="409" r="4" fill="#3ddc84"/>
+    <text x="58" y="414" fill="#a9bcd4">汇聚交换机 SW2</text>
+
+    <rect x="24" y="436" width="230" height="34" rx="7" fill="#111a28" stroke="#22314a"/>
+    <circle cx="42" cy="453" r="4" fill="#f0b429"/>
+    <text x="58" y="458" fill="#a9bcd4">接入交换机 SW3</text>
+
+    <rect x="24" y="480" width="230" height="34" rx="7" fill="#111a28" stroke="#22314a"/>
+    <circle cx="42" cy="497" r="4" fill="#3ddc84"/>
+    <text x="58" y="502" fill="#a9bcd4">SW4</text>
+
+    <rect x="24" y="524" width="230" height="34" rx="7" fill="#111a28" stroke="#22314a"/>
+    <circle cx="42" cy="541" r="4" fill="#3ddc84"/>
+    <text x="58" y="546" fill="#a9bcd4">SW5</text>
+  </g>
+
+  <rect x="276" y="58" width="640" height="608" rx="10" fill="url(#panel)" stroke="#1e2a3c"/>
+  <text x="296" y="88" fill="#93a7c0" font-family="Segoe UI, Arial" font-size="13" font-weight="600">AI 助手</text>
+
+  <g font-family="Segoe UI, Arial" font-size="13">
+    <text x="296" y="122" fill="#e6eefc">在 SW4 上创建 VLAN 50，配 Vlanif50 地址 10.50.0.1/24</text>
+
+    <rect x="296" y="140" width="300" height="26" rx="6" fill="#132238"/>
+    <text x="308" y="158" fill="#7fb2ea" font-size="12">读取 SW4 配置 …</text>
+
+    <rect x="296" y="176" width="470" height="26" rx="6" fill="#132238"/>
+    <text x="308" y="194" fill="#7fb2ea" font-size="12">system-view → vlan 50 → interface Vlanif50 → ip address 10.50.0.1 255.255.255.0</text>
+
+    <rect x="296" y="212" width="380" height="26" rx="6" fill="#132238"/>
+    <text x="308" y="230" fill="#7fb2ea" font-size="12">下发完成，校验中 …</text>
+
+    <rect x="296" y="252" width="560" height="96" rx="8" fill="#0f1a29" stroke="#24384f"/>
+    <text x="312" y="276" fill="#9fb9d6" font-size="12">已完成：</text>
+    <text x="312" y="298" fill="#cfe0f5" font-size="12">· VLAN 50 已创建，状态 enable</text>
+    <text x="312" y="318" fill="#cfe0f5" font-size="12">· Vlanif50 地址 10.50.0.1/24 已生效</text>
+    <text x="312" y="338" fill="#cfe0f5" font-size="12">· 当前无成员端口</text>
+  </g>
+
+  <rect x="928" y="58" width="258" height="608" rx="10" fill="#0b1018" stroke="#1e2a3c"/>
+  <text x="948" y="88" fill="#93a7c0" font-family="Segoe UI, Arial" font-size="13" font-weight="600">CLI</text>
+  <g font-family="Consolas, monospace" font-size="11.5">
+    <text x="944" y="118" fill="#7ad0a0">[SW4] system-view</text>
+    <text x="944" y="136" fill="#8ea6c0">Enter system view, return user view with Ctrl+Z.</text>
+    <text x="944" y="158" fill="#7ad0a0">[SW4] vlan 50</text>
+    <text x="944" y="178" fill="#8ea6c0">Info: This operation may take a few seconds.</text>
+    <text x="944" y="200" fill="#7ad0a0">[SW4-vlan50] quit</text>
+    <text x="944" y="222" fill="#7ad0a0">[SW4] interface Vlanif50</text>
+    <text x="944" y="244" fill="#7ad0a0">[SW4-Vlanif50] ip address 10.50.0.1 24</text>
+    <text x="944" y="266" fill="#8ea6c0">% Interface Vlanif50 is UP</text>
+    <text x="944" y="288" fill="#7ad0a0">[SW4-Vlanif50] quit</text>
+    <text x="944" y="310" fill="#7ad0a0">[SW4] display vlan 50</text>
+    <text x="944" y="332" fill="#8ea6c0">VLAN 50 is enabled</text>
+  </g>
+</svg>

@@ -1,0 +1,86 @@
+[
+  {
+    "id": "AR1",
+    "name": "出口路由器 AR1",
+    "vendor": "huawei",
+    "driver": "telnet",
+    "host": "127.0.0.1",
+    "port": 2010,
+    "username": "",
+    "password": "",
+    "device_type": "",
+    "site": ""
+  },
+  {
+    "id": "SW1",
+    "name": "接入交换机 SW1",
+    "vendor": "huawei",
+    "driver": "telnet",
+    "host": "127.0.0.1",
+    "port": 2003,
+    "username": "",
+    "password": "",
+    "device_type": "",
+    "site": ""
+  },
+  {
+    "id": "SW2",
+    "name": "汇聚交换机 SW2",
+    "vendor": "huawei",
+    "driver": "telnet",
+    "host": "127.0.0.1",
+    "port": 2004,
+    "username": "",
+    "password": "",
+    "device_type": "",
+    "site": ""
+  },
+  {
+    "id": "SW3",
+    "name": "接入交换机 SW3",
+    "vendor": "huawei",
+    "driver": "telnet",
+    "host": "127.0.0.1",
+    "port": 2005,
+    "username": "",
+    "password": "",
+    "device_type": "",
+    "site": ""
+  },
+  {
+    "id": "SW4",
+    "name": "SW4",
+    "vendor": "huawei",
+    "driver": "telnet",
+    "host": "127.0.0.1",
+    "port": 2006,
+    "username": "",
+    "password": "",
+    "device_type": "",
+    "site": ""
+  },
+  {
+    "id": "SW5",
+    "name": "SW5",
+    "vendor": "huawei",
+    "driver": "telnet",
+    "host": "127.0.0.1",
+    "port": 2007,
+    "username": "",
+    "password": "",
+    "device_type": "",
+    "site": ""
+  },
+  {
+    "id": "AC1",
+    "name": "AC1",
+    "vendor": "huawei",
+    "driver": "telnet",
+    "host": "127.0.0.1",
+    "port": 2008,
+    "username": "",
+    "password": "",
+    "device_type": "",
+    "site": ""
+  }
+]

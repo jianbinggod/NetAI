@@ -1,0 +1,2 @@
+# 设备清单（可留空，设备也可以从界面添加，存在 data/devices.json）
+devices: []
